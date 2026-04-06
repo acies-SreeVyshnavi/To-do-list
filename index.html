@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priority To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="page-header">
+            <div>
+                <h1>My To-Do List</h1>
+                <p>Track your top priorities and keep your day organized with clear, easy-to-read tasks.</p>
+            </div>
+            <div class="header-actions">
+                <button id="themeToggle" class="theme-toggle" type="button">🌙</button>
+                <span class="brand">Priority Planner</span>
+            </div>
+        </header>
+
+        <section class="input-section">
+            <label class="input-group">
+                <span>Task</span>
+                <input type="text" id="taskInput" placeholder="Enter your task..." autocomplete="off">
+            </label>
+            <label class="input-group">
+                <span>Priority</span>
+                <select id="taskPriority">
+                    <option value="High">High</option>
+                    <option value="Medium">Medium</option>
+                    <option value="Low">Low</option>
+                </select>
+            </label>
+            <button id="addBtn" type="button">Add Task</button>
+        </section>
+
+        <p id="errorMsg" class="error-msg"></p>
+        <div id="taskSummary" class="task-summary"></div>
+        <div class="progress-wrapper">
+            <div class="progress-label">
+                <span>Completion</span>
+                <span id="progressPercent">0%</span>
+            </div>
+            <div class="progress-bar">
+                <div id="progressFill" class="progress-fill"></div>
+            </div>
+        </div>
+        <ul id="taskList" class="task-list"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
