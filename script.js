@@ -134,7 +134,7 @@ function displayTasks() {
             task.completed = !task.completed;
             displayTasks();
         });
-
+                //deleteing the task
         const deleteBtn = document.createElement("button");
         deleteBtn.textContent = "×";
         deleteBtn.classList.add("delete-btn");
